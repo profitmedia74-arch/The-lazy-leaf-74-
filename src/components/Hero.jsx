@@ -10,7 +10,7 @@ export default function Hero() {
   return (
     <section className="hero" id="top" aria-label="Welcome to The Lazy Leaf">
       <img
-        src="/images/hero-interior.jpg"
+        src={`${import.meta.env.BASE_URL}images/hero-interior.jpg`}
         alt="Sunlit interior of The Lazy Leaf cafe in Talwandi, Kota with lush hanging plants, sage green velvet booths, and natural wooden tables"
         className="hero-bg"
       />

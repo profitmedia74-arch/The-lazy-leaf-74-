@@ -65,7 +65,7 @@ export default function Story() {
           <div className="story-media reveal">
             <div className="story-photo-main">
               <img
-                src="/images/garden-seating.jpg"
+                src={`${import.meta.env.BASE_URL}images/garden-seating.jpg`}
                 alt="Outdoor garden courtyard seating at The Lazy Leaf illuminated by warm fairy lights at dusk"
                 loading="lazy"
               />

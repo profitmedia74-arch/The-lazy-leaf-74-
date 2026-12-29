@@ -1,3 +1,4 @@
+
 export const BUSINESS = {
   name: 'The Lazy Leaf',
   tagline: 'Pure Vegetarian Cafe & Garden Dining',
@@ -71,7 +72,7 @@ export const SIGNATURES = [
     price: 405,
     description:
       'Hand-tossed crust layered with smoky tandoori paneer cubes, crisp bell peppers, red onions, olives, sweet corn, and melted mozzarella.',
-    image: '/images/tandoori-pizza.jpg',
+    image: `${import.meta.env.BASE_URL}images/tandoori-pizza.jpg`,
     alt: 'Hand-tossed Tandoori Paneer Pizza on a wooden paddle board',
   },
   {
@@ -83,7 +84,7 @@ export const SIGNATURES = [
     priceLabel: '₹155 – ₹225',
     description:
       'Rich layered cold coffee dusted with cocoa alongside freshly pulled hazelnut, caramel, or vanilla cappuccino (250 ml).',
-    image: '/images/coffee-bar.jpg',
+    image: `${import.meta.env.BASE_URL}images/coffee-bar.jpg`,
     alt: 'Iced Tiramisu cold coffee and frothy hazelnut cappuccino on a wooden cafe table',
   },
   {
@@ -94,7 +95,7 @@ export const SIGNATURES = [
     price: 235,
     description:
       'Crisp golden rice crepe lined with spiced red chutney and comforting potato masala, served with coconut chutney, tomato chutney, and steaming sambar.',
-    image: '/images/mysore-dosa.jpg',
+    image: `${import.meta.env.BASE_URL}images/mysore-dosa.jpg`,
     alt: 'Crispy golden Mysore Masala Dosa served with chutneys and sambar in brass bowls',
   },
   {
@@ -105,7 +106,7 @@ export const SIGNATURES = [
     price: 335,
     description:
       'Char-grilled cottage cheese skewers marinated in spiced yogurt with peppers and onions, plated with mint-coriander chutney and pickled rings.',
-    image: '/images/paneer-tikka.jpg',
+    image: `${import.meta.env.BASE_URL}images/paneer-tikka.jpg`,
     alt: 'Char-grilled Tandoori Paneer Tikka skewers on a slate board with mint chutney',
   },
 ];
@@ -225,49 +226,49 @@ export const MENU_ITEMS = [
 export const GALLERY_ITEMS = [
   {
     id: 'g1',
-    src: '/images/hero-interior.jpg',
+    src: `${import.meta.env.BASE_URL}images/hero-interior.jpg`,
     title: 'Sunlit Indoor Sanctuary',
     subtitle: 'Botanical rafters, sage velvet booths & warm natural light',
     span: 'wide',
   },
   {
     id: 'g2',
-    src: '/images/garden-seating.jpg',
+    src: `${import.meta.env.BASE_URL}images/garden-seating.jpg`,
     title: 'Evening Garden Courtyard',
     subtitle: 'Outdoor seating beneath warm string lights and lush ferns',
     span: 'tall',
   },
   {
     id: 'g3',
-    src: '/images/coffee-bar.jpg',
+    src: `${import.meta.env.BASE_URL}images/coffee-bar.jpg`,
     title: 'Tiramisu Cold Coffee & Cappuccino',
     subtitle: 'Crafted fresh at our espresso bar daily',
     span: 'standard',
   },
   {
     id: 'g4',
-    src: '/images/tandoori-pizza.jpg',
+    src: `${import.meta.env.BASE_URL}images/tandoori-pizza.jpg`,
     title: 'Tandoori Paneer Pizza',
     subtitle: 'Hand-tossed, bubbly crust with charred paneer & garden veggies',
     span: 'standard',
   },
   {
     id: 'g5',
-    src: '/images/mysore-dosa.jpg',
+    src: `${import.meta.env.BASE_URL}images/mysore-dosa.jpg`,
     title: 'Mysore Masala Dosa',
     subtitle: 'Crisp South Indian classic with chutneys & sambar',
     span: 'standard',
   },
   {
     id: 'g6',
-    src: '/images/paneer-tikka.jpg',
+    src: `${import.meta.env.BASE_URL}images/paneer-tikka.jpg`,
     title: 'Tandoori Paneer Tikka',
     subtitle: 'Smoky skewers straight off the tandoor with mint chutney',
     span: 'standard',
   },
   {
     id: 'g7',
-    src: '/images/baked-nachos.jpg',
+    src: `${import.meta.env.BASE_URL}images/baked-nachos.jpg`,
     title: 'Baked Mexican Nachos',
     subtitle: 'Loaded with melted cheese, kidney beans, olives & fresh salsa',
     span: 'standard',

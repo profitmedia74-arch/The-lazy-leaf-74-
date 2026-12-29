@@ -72,7 +72,7 @@ export default function Story() {
             </div>
             <div className="story-photo-secondary">
               <img
-                src="/images/coffee-bar.jpg"
+                src={`${import.meta.env.BASE_URL}images/coffee-bar.jpg`}
                 alt="Iced tiramisu cold coffee and hazelnut cappuccino with latte art at The Lazy Leaf"
                 loading="lazy"
               />
